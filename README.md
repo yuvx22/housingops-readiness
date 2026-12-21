@@ -2,7 +2,7 @@
 
 **Six open issues. Three blocked rooms.** A housing supervisor needs to know how many rooms are unavailable for move-in. Counting repair tickets gives the wrong answer when several tickets concern the same room.
 
-This runnable TypeScript sample extracts the permission checks, building aggregation and answer formatting from my independent HousingOps project. It replaces database queries with two synthetic building summaries. The full Next.js application and its development history remain private.
+This runnable TypeScript sample extracts the permission checks, building aggregation and answer formatting from my independent HousingOps project. It replaces database queries with two synthetic building summaries. See the [full HousingOps platform](https://github.com/yuvx22/housingops-platform) for the Next.js application, screenshots and test suites.
 
 ## Try it locally
 
